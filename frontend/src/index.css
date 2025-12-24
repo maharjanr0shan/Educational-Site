@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300&display=swap");
+
+.containerClass {
+  width: 95%;
+  margin: auto;
+}
+
+@media (min-width: 480px) {
+  .containerClass {
+    width: 90%;
+  }
+}
+
+@media (min-width: 768px) {
+  .containerClass {
+    width: 85%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .containerClass {
+    width: 80%;
+  }
+}
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-in {
+  animation: slideIn 1s ease-out;
+}
